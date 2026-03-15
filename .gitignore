@@ -1,0 +1,27 @@
+# ── Secrets & credentials ─────────────────────────────
+.env
+credentials.json
+token.json
+.streamlit/secrets.toml
+
+# ── Temporary / intermediate files ────────────────────
+.tmp/
+
+# ── Python cache ──────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ── Virtual environments ──────────────────────────────
+venv/
+.venv/
+env/
+
+# ── IDE & OS ──────────────────────────────────────────
+.vscode/
+.idea/
+*.code-workspace
+pyrightconfig.json
+.DS_Store
+Thumbs.db
